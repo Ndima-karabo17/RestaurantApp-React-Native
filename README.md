@@ -25,3 +25,13 @@ Checkout & Ordering: * Flexible delivery address selection.
 Secure payment processing via integrated API (test mode).
 
 Automatic order linking to user profiles via UID.
+
+
+Admin Dashboard
+-
+
+Restaurant Management: Update restaurant details and operating info.
+
+Inventory Control: Add, update, or remove food items and categories.
+
+Analytics: Visual data representation using charts to track sales trends and order history.
