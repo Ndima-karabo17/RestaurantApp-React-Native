@@ -35,3 +35,10 @@ Restaurant Management: Update restaurant details and operating info.
 Inventory Control: Add, update, or remove food items and categories.
 
 Analytics: Visual data representation using charts to track sales trends and order history.
+
+
+Dependencies to install
+-
+npm install
+
+npx expo install @expo/vector-icons/Ionicons
